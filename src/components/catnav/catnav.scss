@@ -1,0 +1,36 @@
+.cat-nav-container {
+  background-color: #1e1e1e;
+  max-width: 100%;
+  border-top: 1px solid #444444;
+
+  .list-items {
+    list-style-type: none;
+    display: inline-block;
+    margin: 0.2em 1em;
+    padding: 0.4em;
+    height: 2.5em;
+    a {
+      text-decoration: none;
+      color: #fff;
+      height: 1.8em;
+      font-size: 1em;
+      font-weight: 700;
+      position: relative;
+      &::after {
+        content: "";
+        display: block;
+        position: absolute;
+        left: 0;
+        bottom: -2px;
+        width: 100%;
+        height: 0.2em;
+        background-color: rgb(235, 235, 235);
+        transform: scaleX(0);
+        transition: transform 0.2s ease;
+      }
+      &:hover::after {
+        transform: scaleX(1);
+      }
+    }
+  }
+}
